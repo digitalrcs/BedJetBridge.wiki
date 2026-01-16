@@ -1,14 +1,1 @@
-Welcome to the BedJetBridge wiki!
-[Development.md](https://github.com/user-attachments/files/24675784/Development.md)
-[FAQ.md](https://github.com/user-attachments/files/24675785/FAQ.md)
-[Getting-Started.md](https://github.com/user-attachments/files/24675786/Getting-Started.md)
-[Home.md](https://github.com/user-attachments/files/24675787/Home.md)
-[Matter-Behavior-and-Mappings.md](https://github.com/user-attachments/files/24675788/Matter-Behavior-and-Mappings.md)
-[Security.md](https://github.com/user-attachments/files/24675790/Security.md)
-[Status-UI.md](https://github.com/user-attachments/files/24675791/Status-UI.md)
-[Troubleshooting.md](https://github.com/user-attachments/files/24675792/Troubleshooting.md)
-[_Footer.md](https://github.com/user-attachments/files/24675794/_Footer.md)
-[_Sidebar.md](https://github.com/user-attachments/files/24675795/_Sidebar.md)
-[Architecture.md](https://github.com/user-attachments/files/24675796/Architecture.md)
-[BedJetWebSchedule-API.md](https://github.com/user-attachments/files/24675797/BedJetWebSchedule-API.md)
-[Configuration-and-Recovery.md](https://github.com/user-attachments/files/24675798/Configuration-and-Recovery.md)
+Wiki
